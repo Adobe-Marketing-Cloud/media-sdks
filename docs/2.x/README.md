@@ -9,8 +9,7 @@ After you download the Media SDK for your video app or player, follow the inform
 - [Android](android-setup.md)
 - [iOS](ios-setup.md)
 - [JavaScript](javascript-setup.md)
-- [Roku](roku-setup.md)
-- [Roku SceneGraph](roku-scenegraph.md)
+- [Roku](https://experienceleague.adobe.com/en/docs/media-analytics/using/implementation/analytics-only/roku-2x)
 - [Chromecast](chromecast-setup.md)
 
 ## Tracking Scenarios
