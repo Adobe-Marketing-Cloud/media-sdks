@@ -125,7 +125,7 @@ Media Analytics tracking implementations generate two types of tracking calls:
 
 For more information about tracking server options, see [`trackingServerSecure`](https://experienceleague.adobe.com/en/docs/analytics/implementation/vars/config-vars/trackingserversecure).
 
-> An RDC tracking server or CNAME resolving to an RDC server is required for the Visitor ID service.
+> An RDC tracking server or CNAME resolving to an RDC server is required for the Visitor ID Service.
 
 **Media Analytics (Heartbeats) server**
 

@@ -18,13 +18,13 @@ Complete and record the following actions (in order):
 
     **Tracking Servers** (For all website and mobile apps):
 
-    * **Adobe Analytics (AppMeasurement) server**: An RDC tracking server or CNAME that resolves to an RDC tracking server is required for the Experience Cloud Visitor ID service. The Adobe Analytics tracking server should end in "`.sc.omtrdc.net`" or be a CNAME.
+    * **Adobe Analytics (AppMeasurement) server**: An RDC tracking server or CNAME that resolves to an RDC tracking server is required for the Visitor ID Service. The Adobe Analytics tracking server should end in "`.sc.omtrdc.net`" or be a CNAME.
 
     * **Media Analytics (Heartbeats) server**: This server always has the format "`[namespace].hb.omtrdc.net`", where `[namespace]` specifies your company name. This name is provided by Adobe.
 
     You need to validate certain key variables that are universal across all tracking calls:
 
-    **Visitor ID (`mid`)**: The `mid` variable is used to capture the value set in the AMCV cookie. The `mid` variable is the primary identification value for both websites and mobile apps, and also indicates that the Experience Cloud Visitor ID service is set up properly. It is found in both Adobe Analytics (AppMeasurement) and Media Analytics (heartbeats) calls.
+    **Visitor ID (`mid`)**: The `mid` variable is used to capture the value set in the AMCV cookie. The `mid` variable is the primary identification value for both websites and mobile apps, and also indicates that the Visitor ID Service is set up properly. It is found in both Adobe Analytics (AppMeasurement) and Media Analytics (heartbeats) calls.
 
     * **Adobe Analytics Start call**
 

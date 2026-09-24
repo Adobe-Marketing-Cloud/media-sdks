@@ -90,9 +90,9 @@ The Adobe Mobile Library for Chromecast v3.x for CX Enterprise lets you measure 
    | `playerName` | String that represents the name of the player. |
 
 
-1. Configure Experience Cloud Visitor ID.
+1. Configure the Visitor ID Service.
 
-   The Experience Cloud Visitor ID service provides a universal Visitor ID across CX Enterprise. The Visitor ID service is required by Media Analytics and other CX Enterprise integrations.
+   The Visitor ID Service provides a universal Visitor ID across CX Enterprise. The Visitor ID Service is required by Media Analytics and other CX Enterprise integrations.
 
    Verify that your `ADBMobileConfig` config contains your `marketingCloud` organization ID.
 
@@ -106,15 +106,15 @@ The Adobe Mobile Library for Chromecast v3.x for CX Enterprise lets you measure 
 
    > **Important:** Ensure that you include `@AdobeOrg`.
 
-   After the configuration is complete, an Experience Cloud Visitor ID is generated and is included on all hits. Other Visitor IDs, such as `custom` and `automatically-generated`, continue to be sent with each hit.
+   After the configuration is complete, an ECID is generated and is included on all hits. Other Visitor IDs, such as `custom` and `automatically-generated`, continue to be sent with each hit.
 
-   **Experience Cloud Visitor ID Service Methods**
+   **Visitor ID Service Methods**
 
-   > **Tip:** Experience Cloud Visitor ID methods are prefixed with `visitor`.
+   > **Tip:** Visitor ID Service methods are prefixed with `visitor`.
 
    | Method | Description |
    | --- | --- |
-   | `getMarketingCloudID()` | Retrieves the visitor ID from the Visitor ID service. `ADBMobile.visitor.getMarketingCloudID();` |
+   | `getMarketingCloudID()` | Retrieves the visitor ID from the Visitor ID Service. `ADBMobile.visitor.getMarketingCloudID();` |
    | `syncIdentifiers()` | With the visitor ID, you can set additional customer IDs that can be associated with each visitor. The Visitor API accepts multiple customer IDs for the same visitor and a customer type identifier to separate the scope of the different customer IDs. This method corresponds to `setCustomerIDs()` in the JavaScript library. For example: `var identifiers = {}; identifiers["idType"] = "idValue"; ADBMobile.visitor.syncIdentifiers(identifiers);` |
 
 1. For tracking media, implement MediaDelegate protocol
